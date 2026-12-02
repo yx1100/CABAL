@@ -1,0 +1,44 @@
+CABAL RIA 0.7134 n=1100
+
+== csp: 18 configs; RIA range 47.90-48.11; exact range 3.27-3.36
+    {"hs": 30, "wA": 3}                                          RIA  48.11 exact  3.36 NLL 1.252 Brier 0.648
+    {"hs": 1, "wA": 3}                                           RIA  48.04 exact  3.36 NLL 1.254 Brier 0.649
+    {"hs": 1, "wA": 1.5}                                         RIA  48.03 exact  3.36 NLL 1.327 Brier 0.675
+    {"hs": 30, "wA": 100.0}                                      RIA  48.03 exact  3.36 NLL 1.358 Brier 0.666
+    {"hs": 30, "wA": 10}                                         RIA  48.03 exact  3.36 NLL 1.236 Brier 0.646
+    {"hs": 5, "wA": 3}                                           RIA  48.03 exact  3.36 NLL 1.252 Brier 0.649
+    {"hs": 1, "wA": 100.0}                                       RIA  48.02 exact  3.36 NLL 1.361 Brier 0.667
+    {"hs": 5, "wA": 100.0}                                       RIA  48.02 exact  3.36 NLL 1.358 Brier 0.666
+    {"hs": 1, "wA": 1000000.0}                                   RIA  48.02 exact  3.36 NLL 2.073 Brier 0.675
+    {"hs": 30, "wA": 1000000.0}                                  RIA  48.02 exact  3.36 NLL 2.068 Brier 0.674
+    {"hs": 1, "wA": 10}                                          RIA  48.02 exact  3.36 NLL 1.239 Brier 0.647
+    {"hs": 5, "wA": 10000.0}                                     RIA  48.02 exact  3.36 NLL 1.711 Brier 0.674
+    {"hs": 30, "wA": 10000.0}                                    RIA  48.02 exact  3.36 NLL 1.711 Brier 0.674
+    {"hs": 5, "wA": 1000000.0}                                   RIA  48.02 exact  3.36 NLL 2.069 Brier 0.674
+  * {"hs": 1, "wA": 10000.0}                                     RIA  48.02 exact  3.36 NLL 1.715 Brier 0.675
+    {"hs": 5, "wA": 10}                                          RIA  48.01 exact  3.36 NLL 1.236 Brier 0.646
+    {"hs": 5, "wA": 1.5}                                         RIA  47.91 exact  3.36 NLL 1.325 Brier 0.675
+    {"hs": 30, "wA": 1.5}                                        RIA  47.90 exact  3.27 NLL 1.325 Brier 0.675
+  CABAL - best csp: +23.23 pp RIA, 95% CI [21.63, 24.82]; best exact 3.36
+
+== labtom: 8 configs; RIA range 43.07-43.65; exact range 2.45-3.00
+    {"beta": 4}                                                  RIA  43.65 exact  2.45 NLL 2.437 Brier 0.826
+  * {"beta": 1.5}                                                RIA  43.64 exact  2.91 NLL 1.335 Brier 0.689
+    {"beta": 1.4142135623730951}                                 RIA  43.62 exact  2.82 NLL 1.316 Brier 0.684
+    {"beta": 2}                                                  RIA  43.57 exact  3.00 NLL 1.481 Brier 0.719
+    {"beta": 2.8284271247461903}                                 RIA  43.56 exact  2.64 NLL 1.839 Brier 0.773
+    {"beta": 1}                                                  RIA  43.48 exact  2.82 NLL 1.262 Brier 0.669
+    {"beta": 0.7071067811865476}                                 RIA  43.22 exact  2.73 NLL 1.265 Brier 0.668
+    {"beta": 0.5}                                                RIA  43.07 exact  2.64 NLL 1.290 Brier 0.674
+  CABAL - best labtom: +27.70 pp RIA, 95% CI [26.04, 29.43]; best exact 2.45
+
+== bird: 8 configs; RIA range 36.11-37.76; exact range 0.27-0.36
+    {"batch": null, "epochs": 250, "levels": "used", "lr": 0.01} RIA  37.76 exact  0.36 NLL 1.402 Brier 0.713
+    {"batch": null, "epochs": 250, "levels": "orig", "lr": 0.05} RIA  37.76 exact  0.27 NLL 1.404 Brier 0.714
+  * {"batch": null, "epochs": 250, "levels": "used", "lr": 0.05} RIA  37.64 exact  0.27 NLL 1.403 Brier 0.714
+    {"batch": null, "epochs": 500, "levels": "used", "lr": 0.1}  RIA  37.64 exact  0.27 NLL 1.404 Brier 0.714
+    {"batch": null, "epochs": 500, "levels": "orig", "lr": 0.1}  RIA  37.64 exact  0.27 NLL 1.404 Brier 0.714
+    {"batch": null, "epochs": 250, "levels": "orig", "lr": 0.01} RIA  37.59 exact  0.36 NLL 1.403 Brier 0.713
+    {"batch": 4, "epochs": 20, "levels": "used", "lr": 0.01}     RIA  36.19 exact  0.27 NLL 1.432 Brier 0.723
+    {"batch": 4, "epochs": 20, "levels": "orig", "lr": 0.01}     RIA  36.11 exact  0.36 NLL 1.432 Brier 0.723
+  CABAL - best bird: +33.59 pp RIA, 95% CI [32.13, 35.08]; best exact 0.36

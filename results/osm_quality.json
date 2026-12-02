@@ -1,0 +1,1979 @@
+{
+  "schema_version": 4,
+  "model_name": "CABAL",
+  "parser_prompt_versions": {
+    "werewolf-compact-calibrated-v3": 40
+  },
+  "audit_scope": "development_prompt_calibration_audit",
+  "independence_status": "not_independent_final_audit: the prompt was revised against these same 40 speeches and then re-scored on them",
+  "n_speeches": 40,
+  "n_games": 40,
+  "reference_annotation": {
+    "status_counts": {
+      "human_verified": 40
+    },
+    "human_corrections": 40,
+    "n_reviewers": 2,
+    "n_double_annotated_speeches": 40,
+    "cohen_kappa": 0.7206703910614525,
+    "observed_agreement": 0.875,
+    "speech_action_set_exact_agreement": 0.525,
+    "unit": "binary presence of each action type per speech",
+    "action_vocabulary": [
+      "role_claim",
+      "check_result",
+      "accusation",
+      "defense",
+      "vote_intention",
+      "general_speech"
+    ]
+  },
+  "normalization": {
+    "self_defense_null_target": "speaker",
+    "speech_result_fallback": "deterministic_content_parse",
+    "gold_labels_not_modified": true
+  },
+  "metrics": {
+    "action": {
+      "precision": 0.6410256410256411,
+      "recall": 1.0,
+      "f1": 0.7812500000000001,
+      "true_positive": 100,
+      "gold": 100,
+      "predicted": 156
+    },
+    "action_target": {
+      "precision": 0.5538461538461539,
+      "recall": 0.8888888888888888,
+      "f1": 0.6824644549763034,
+      "true_positive": 72,
+      "gold": 81,
+      "predicted": 130
+    },
+    "semantic_payload": {
+      "precision": 0.6458333333333334,
+      "recall": 0.96875,
+      "f1": 0.775,
+      "true_positive": 31,
+      "gold": 32,
+      "predicted": 48
+    },
+    "action_tag": {
+      "precision": 0.5576923076923077,
+      "recall": 0.87,
+      "f1": 0.6796875000000001,
+      "true_positive": 87,
+      "gold": 100,
+      "predicted": 156
+    },
+    "speech_exact_match": 0.175,
+    "per_action": {
+      "accusation": {
+        "precision": 0.49206349206349204,
+        "recall": 1.0,
+        "f1": 0.6595744680851063,
+        "true_positive": 31,
+        "gold": 31,
+        "predicted": 63
+      },
+      "check_result": {
+        "precision": 0.8571428571428571,
+        "recall": 0.8571428571428571,
+        "f1": 0.8571428571428571,
+        "true_positive": 6,
+        "gold": 7,
+        "predicted": 7
+      },
+      "defense": {
+        "precision": 0.6666666666666666,
+        "recall": 0.7878787878787878,
+        "f1": 0.7222222222222221,
+        "true_positive": 26,
+        "gold": 33,
+        "predicted": 39
+      },
+      "general_speech": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "true_positive": 4,
+        "gold": 4,
+        "predicted": 6
+      },
+      "role_claim": {
+        "precision": 0.7,
+        "recall": 0.9333333333333333,
+        "f1": 0.8,
+        "true_positive": 14,
+        "gold": 15,
+        "predicted": 20
+      },
+      "vote_intention": {
+        "precision": 0.42857142857142855,
+        "recall": 0.9,
+        "f1": 0.5806451612903225,
+        "true_positive": 9,
+        "gold": 10,
+        "predicted": 21
+      }
+    }
+  },
+  "per_speech": [
+    {
+      "annotation_id": "VIGIL-OSM-062",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "defense",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 8,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "accusation",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 8,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 2,
+          "result": "vote",
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "villager",
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-065",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "hunter",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 9,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "accusation",
+          "target": 9,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "hunter",
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 4,
+          "result": "vote",
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 6,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-066",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "defense",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 8,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "general_speech",
+          "target": null,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-124",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "defense",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "defense",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 8,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 9,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-127",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "defense",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "defense",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 6,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-128",
+      "action_exact_match": true,
+      "gold_actions": [
+        {
+          "action": "defense",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "defense",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-006",
+      "action_exact_match": true,
+      "gold_actions": [
+        {
+          "action": "general_speech",
+          "target": null,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "general_speech",
+          "target": null,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-008",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "defense",
+          "target": 8,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "vote_intention",
+          "target": 8,
+          "result": "vote",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 8,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-009",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "defense",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 5,
+          "result": null,
+          "tag": "Inference"
+        },
+        {
+          "action": "accusation",
+          "target": 7,
+          "result": null,
+          "tag": "Inference"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "accusation",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "villager",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 6,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 2,
+          "result": "not_vote",
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 5,
+          "result": "not_vote",
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 7,
+          "result": "not_vote",
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-132",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "werewolf",
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "general_speech",
+          "target": null,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-073",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "accusation",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 1,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "accusation",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-134",
+      "action_exact_match": true,
+      "gold_actions": [
+        {
+          "action": "general_speech",
+          "target": null,
+          "result": null,
+          "tag": "Emotional"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "general_speech",
+          "target": null,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-136",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "seer",
+          "tag": "Claim"
+        },
+        {
+          "action": "check_result",
+          "target": 7,
+          "result": "good",
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 9,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "seer",
+          "tag": "Claim"
+        },
+        {
+          "action": "check_result",
+          "target": 7,
+          "result": "good",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 9,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-137",
+      "action_exact_match": true,
+      "gold_actions": [
+        {
+          "action": "vote_intention",
+          "target": 1,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "vote_intention",
+          "target": 1,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-074",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "seer",
+          "tag": "Claim"
+        },
+        {
+          "action": "check_result",
+          "target": 3,
+          "result": "good",
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 8,
+          "result": null,
+          "tag": "Inference"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "seer",
+          "tag": "Claim"
+        },
+        {
+          "action": "check_result",
+          "target": 3,
+          "result": "good",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 2,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-075",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "defense",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 9,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 1,
+          "result": null,
+          "tag": "Inference"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "defense",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 9,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-019",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "seer",
+          "tag": "Claim"
+        },
+        {
+          "action": "check_result",
+          "target": 6,
+          "result": "werewolf",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 6,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "seer",
+          "tag": "Claim"
+        },
+        {
+          "action": "check_result",
+          "target": 6,
+          "result": "werewolf",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 6,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 6,
+          "result": "vote",
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 8,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-142",
+      "action_exact_match": true,
+      "gold_actions": [
+        {
+          "action": "general_speech",
+          "target": null,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "general_speech",
+          "target": null,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-144",
+      "action_exact_match": true,
+      "gold_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "villager",
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "villager",
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-145",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "hunter",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "hunter",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 8,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 9,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 6,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-026",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "accusation",
+          "target": 1,
+          "result": null,
+          "tag": "Inference"
+        },
+        {
+          "action": "accusation",
+          "target": 7,
+          "result": null,
+          "tag": "Inference"
+        },
+        {
+          "action": "defense",
+          "target": 9,
+          "result": null,
+          "tag": "Inference"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "accusation",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 9,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-027",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "seer",
+          "tag": "Claim"
+        },
+        {
+          "action": "check_result",
+          "target": 4,
+          "result": "werewolf",
+          "tag": "Claim"
+        },
+        {
+          "action": "check_result",
+          "target": 7,
+          "result": "good",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 4,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "seer",
+          "tag": "Claim"
+        },
+        {
+          "action": "check_result",
+          "target": 4,
+          "result": "werewolf",
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 9,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 9,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 4,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-147",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "general_speech",
+          "target": null,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "accusation",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-082",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "defense",
+          "target": 8,
+          "result": null,
+          "tag": "Inference"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "general_speech",
+          "target": null,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-148",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "defense",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "villager",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-151",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "werewolf",
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "defense",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "werewolf",
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-036",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "seer",
+          "tag": "Claim"
+        },
+        {
+          "action": "check_result",
+          "target": 3,
+          "result": "good",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 5,
+          "result": null,
+          "tag": "Inference"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "seer",
+          "tag": "Claim"
+        },
+        {
+          "action": "check_result",
+          "target": 3,
+          "result": "good",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 5,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-045",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "accusation",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 8,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "accusation",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 6,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 8,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 8,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 8,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-046",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "seer",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 8,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 7,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "seer",
+          "tag": "Claim"
+        },
+        {
+          "action": "check_result",
+          "target": 4,
+          "result": "good",
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 7,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-166",
+      "action_exact_match": true,
+      "gold_actions": [
+        {
+          "action": "vote_intention",
+          "target": 7,
+          "result": "vote",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "vote_intention",
+          "target": 7,
+          "result": "vote",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-048",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "villager",
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 9,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "villager",
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 9,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 8,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-050",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "defense",
+          "target": 8,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "villager",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 3,
+          "result": "vote",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 5,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-101",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "defense",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 9,
+          "result": "vote",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "villager",
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 9,
+          "result": "vote",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-102",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "defense",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "defense",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-103",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "seer",
+          "tag": "Claim"
+        },
+        {
+          "action": "check_result",
+          "target": 1,
+          "result": "good",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "seer",
+          "tag": "Claim"
+        },
+        {
+          "action": "check_result",
+          "target": 1,
+          "result": "good",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 6,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-105",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "defense",
+          "target": 5,
+          "result": null,
+          "tag": "Inference"
+        },
+        {
+          "action": "defense",
+          "target": 8,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "defense",
+          "target": 8,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 7,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-058",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "accusation",
+          "target": 5,
+          "result": null,
+          "tag": "Inference"
+        },
+        {
+          "action": "defense",
+          "target": 1,
+          "result": null,
+          "tag": "Inference"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "defense",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 8,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 6,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 1,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-174",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "defense",
+          "target": 8,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "villager",
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-060",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "witch",
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "witch",
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 2,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    },
+    {
+      "annotation_id": "VIGIL-OSM-120",
+      "action_exact_match": false,
+      "gold_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "seer",
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 7,
+          "result": "vote",
+          "tag": "Claim"
+        }
+      ],
+      "predicted_actions": [
+        {
+          "action": "role_claim",
+          "target": null,
+          "result": "seer",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "vote_intention",
+          "target": 7,
+          "result": "vote",
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 3,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 5,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 1,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "accusation",
+          "target": 8,
+          "result": null,
+          "tag": "Claim"
+        },
+        {
+          "action": "defense",
+          "target": 4,
+          "result": null,
+          "tag": "Claim"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "dataset": "FanLang-9",
+  "source": {
+    "paper": "https://arxiv.org/abs/2402.02330",
+    "repository": "https://github.com/boluoweifenda/werewolf",
+    "repository_license": "MIT",
+    "content": "human nine-player Werewolf gameplay with ASR speech"
+  },
+  "development": {
+    "n_games": 600,
+    "unique_source_files": 600,
+    "unique_source_hashes": 600,
+    "unique_rooms": 251,
+    "unique_known_players": 2055,
+    "games_with_complete_player_ids": 425,
+    "speech_count": 10795,
+    "text_chars": 4938399,
+    "months": {
+      "202308": 290,
+      "202309": 153,
+      "202310": 128,
+      "202311": 29
+    },
+    "outcomes": {
+      "Werewolves Win": 323,
+      "The good side wins": 277
+    }
+  },
+  "test": {
+    "n_games": 1100,
+    "unique_source_files": 1100,
+    "unique_source_hashes": 1100,
+    "unique_rooms": 378,
+    "unique_known_players": 2956,
+    "games_with_complete_player_ids": 774,
+    "speech_count": 20045,
+    "text_chars": 9150996,
+    "months": {
+      "202308": 531,
+      "202309": 281,
+      "202310": 235,
+      "202311": 53
+    },
+    "outcomes": {
+      "The good side wins": 507,
+      "Werewolves Win": 593
+    }
+  },
+  "recomputed_source_hashes": {
+    "development": {
+      "checked": 600,
+      "mismatched": [],
+      "missing": []
+    },
+    "test": {
+      "checked": 1100,
+      "mismatched": [],
+      "missing": []
+    }
+  },
+  "cross_split": {
+    "source_file_overlap": 0,
+    "source_sha256_overlap": 0,
+    "room_overlap": 178,
+    "test_games_in_development_rooms": 827,
+    "known_player_overlap": 1369,
+    "test_games_with_known_player_overlap": 774,
+    "claim": "game-file-disjoint, not room- or person-disjoint"
+  },
+  "privacy": {
+    "model_player_identifiers": "within-game seat numbers only",
+    "persistent_player_ids_enter_model": false,
+    "raw_transcripts_in_release_repository": false,
+    "tracked_transcript_bearing_files": 0
+  }
+}

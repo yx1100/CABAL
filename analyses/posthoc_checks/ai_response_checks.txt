@@ -1,0 +1,16 @@
+dev rooms 251 seen 827 unseen 273
+full-dhi ria seen +4.97 [+3.61,+6.37] unseen +5.62 [+3.42,+7.81] seen-unseen -0.65 p=0.657
+full-dhi exact seen +8.10 [+5.32,+11.00] unseen +9.16 [+4.03,+14.29] seen-unseen -1.06 p=0.741
+lean-dhi ria seen +4.07 [+2.93,+5.27] unseen +4.92 [+2.93,+6.92] seen-unseen -0.85 p=0.493
+lean-dhi exact seen +7.13 [+4.59,+9.79] unseen +7.69 [+3.30,+12.09] seen-unseen -0.56 p=0.857
+full-sc ria seen +4.57 [+3.04,+6.11] unseen +2.04 [-0.53,+4.60] seen-unseen +2.53 p=0.108
+full-sc exact seen +6.29 [+3.26,+9.43] unseen +2.56 [-3.30,+8.42] seen-unseen +3.72 p=0.255
+full ria seen 71.03 unseen 72.28 exact seen 20.56 unseen 22.71
+without_osm ria seen 70.13 unseen 71.59 exact seen 19.59 unseen 21.25
+dhi_only ria seen 66.06 unseen 66.67 exact seen 12.45 unseen 13.55
+sc ria seen 66.47 unseen 70.25 exact seen 14.27 unseen 20.15
+no confirmed 820 with 280
+no-F {'full': (69.54, 18.78), 'without_osm': (68.51, 18.05), 'dhi_only': (64.3, 10.98), 'sc': (64.89, 13.66)}
+F {'full': (76.63, 27.86), 'without_osm': (76.31, 25.71), 'dhi_only': (71.83, 17.86), 'sc': (74.76, 21.79)}
+no-F full-sc ria +4.65 [+3.06,+6.25]
+no-F full-sc exact +5.12 [+2.20,+8.05]

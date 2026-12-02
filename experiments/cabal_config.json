@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "model_name": "CABAL",
+  "grc": {
+    "hidden_dim": 32,
+    "n_layers": 2,
+    "dropout": 0.1,
+    "smoothing": 0.05,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "seeds": [42, 43, 44],
+    "mechanical_epochs": 21,
+    "osm_epochs": 9,
+    "osm_correction_weight": 1.0,
+    "training": "fixed_mechanics_then_frozen_osm_residual",
+    "decoding": "public_quota_constrained_map"
+  },
+  "osm": {
+    "prompt_version": "werewolf-compact-calibrated-v3",
+    "model": "deepseek-v4-flash"
+  },
+  "dhi": {
+    "model": "deepseek-v4-flash",
+    "max_tokens": 2048,
+    "joint_proposal_weight": 0.03,
+    "timeline_budget_chars": 24000,
+    "samples": 4,
+    "temperature": 1.0,
+    "pooling": "mean_beliefs_with_disagreement_ess_gate",
+    "budget_matched_baseline": "cot-sc"
+  }
+}

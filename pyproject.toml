@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "CABAL"
+version = "1.0.0"
+description = "End-game role inference for social deduction games"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+# The whole pipeline runs on two third-party packages; the API client is
+# urllib, not requests, so that everything under support/ works in an offline
+# replay with no network stack installed.
+dependencies = [
+    "torch>=2.0",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+# Direct dependency pins, NOT a lockfile: transitive versions and wheel
+# hashes are unconstrained, so this reproduces the interpreter-visible API
+# but not the exact dependency graph.  Generate a hashed lock if that
+# distinction ever needs to close.
+pinned = [
+    "torch==2.12.0",
+    "numpy==1.26.4",
+]
+figures = [
+    "matplotlib>=3.7",
+    "pandas>=2.0",
+    "numpy>=1.24",
+]
+
+[tool.cabal.runtime-environment]
+# Runtime used for the current local experiments. This is recorded for
+# reference only; torch's CPU/CUDA build is chosen by the wheel index, and a
+# pin cannot express it.
+python = "3.12.2"
+torch = "2.12.0"
+# No accelerator is ever selected: relational_correction/ only ever follows an existing
+# tensor's device (`.to(logits.device)` and friends), and every entry tensor
+# is constructed on the default device, which is CPU. The current local runs
+# were produced on a host where MPS was available and unused.
+torch_backend = "cpu (no accelerator selected; tensors follow the default device)"
+numpy = "1.26.4"
+dependency_pinning = "direct pins only; no transitive lock, no wheel hashes"
+
+[tool.setuptools]
+packages = ["baselines", "belief_induction", "data_preparation",
+            "experiments", "legal_world_decoding", "public_record",
+            "relational_correction", "relational_grounding", "support",
+            "workflows"]

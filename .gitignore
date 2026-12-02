@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+
+# Local datasets, verbatim transcripts, and ground-truth labels
+data/
+!data/.gitkeep
+
+# Local experiment artifacts and API caches
+results/current/
+results/runs/
+analyses/**/cache/
+analyses/**/out/
+analyses/**/logs/
+analyses/**/data/
+analyses/**/raw/
+analyses/**/constraints/
+analyses/**/parts/
+analyses/**/replay/
+analyses/**/checkpoints/
+scripts/output/
+*.log

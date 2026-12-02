@@ -1,0 +1,9 @@
+experiment,dataset,json_key,n_games,seeds,weight,RIA,MacroF1,RIA_delta_pp_from_weight_0,MacroF1_delta_pp_from_weight_0,selected,seed_level_values_available
+development,Werewolf dev600,osm_correction_selection.sweep,600,42;43;44,0.0,0.6761111111111111,0.6892222222222222,0.0,0.0,False,False
+development,Werewolf dev600,osm_correction_selection.sweep,600,42;43;44,0.1,0.6762962962962963,0.6895555555555555,0.018518518518517713,0.03333333333332966,False,False
+development,Werewolf dev600,osm_correction_selection.sweep,600,42;43;44,0.2,0.677962962962963,0.6914444444444444,0.18518518518518823,0.22222222222222365,False,False
+development,Werewolf dev600,osm_correction_selection.sweep,600,42;43;44,0.25,0.6777777777777778,0.6913333333333334,0.16666666666667052,0.21111111111111747,False,False
+development,Werewolf dev600,osm_correction_selection.sweep,600,42;43;44,0.3333333333333333,0.6803703703703704,0.6931111111111111,0.4259259259259296,0.38888888888889417,False,False
+development,Werewolf dev600,osm_correction_selection.sweep,600,42;43;44,0.5,0.6801851851851852,0.6941111111111111,0.4074074074074119,0.48888888888889426,False,False
+development,Werewolf dev600,osm_correction_selection.sweep,600,42;43;44,0.75,0.6822222222222222,0.6953333333333334,0.6111111111111067,0.6111111111111178,False,False
+development,Werewolf dev600,osm_correction_selection.sweep,600,42;43;44,1.0,0.6846296296296296,0.6990000000000001,0.8518518518518481,0.9777777777777885,True,False

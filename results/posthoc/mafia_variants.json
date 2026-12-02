@@ -1,0 +1,1897 @@
+{
+ "api_calls": 0,
+ "n_games": 44,
+ "note": "post-hoc descriptive analysis",
+ "summary": {
+  "dhi_only": {
+   "terminal_metrics": {
+    "ria": 0.8669833729216152,
+    "ria_game_mean": 0.8688508461235734,
+    "ria_game_std": 0.13545820797524802,
+    "macro_f1": 0.7839442815249267,
+    "game_exact_match": 0.36363636363636365,
+    "wolf_precision": 0.0,
+    "wolf_recall": 0.0,
+    "wolf_f1": 0.0,
+    "valid_assignment_rate": 1.0,
+    "adversary_precision": 0.0,
+    "adversary_recall": 0.0,
+    "adversary_f1": 0.0
+   },
+   "probabilistic_metrics": {
+    "available": true,
+    "n_games": 44,
+    "nll": 0.5498171522434535,
+    "brier": 0.1746562881252262,
+    "wolf_auroc": 0.8791756854256854,
+    "marginal_accuracy": 0.8403053509560994,
+    "adversary_auroc": 0.8791756854256854
+   },
+   "vs_full": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": -0.008316115702479336,
+      "ci_95": [
+       -0.02463269054178144,
+       0.00813246097337007
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.008316115702479336,
+      "p_value": 0.38146185381461856,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": -0.003135904558118179,
+      "ci_95": [
+       -0.027004551820728286,
+       0.021559926571536485
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.003135904558118179,
+      "p_value": 0.8358164183581642,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": -2.523234146875356e-18,
+      "ci_95": [
+       -0.03787878787878789,
+       0.041666666666666664
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -2.523234146875356e-18,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": -0.045454545454545456,
+      "ci_95": [
+       -0.13636363636363635,
+       0.045454545454545456
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.045454545454545456,
+      "p_value": 0.6275372462753724,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   },
+   "vs_dhi_only": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": 0.0,
+      "ci_95": [
+       0.0,
+       0.0
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": 0.0,
+      "ci_95": [
+       0.0,
+       0.0
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": 0.0,
+      "ci_95": [
+       0.0,
+       0.0
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": 0.0,
+      "ci_95": [
+       0.0,
+       0.0
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   }
+  },
+  "full": {
+   "terminal_metrics": {
+    "ria": 0.8764845605700713,
+    "ria_game_mean": 0.8771669618260528,
+    "ria_game_std": 0.1262967262054606,
+    "macro_f1": 0.7974313420682508,
+    "game_exact_match": 0.4090909090909091,
+    "wolf_precision": 0.7464788732394366,
+    "wolf_recall": 0.6091954022988506,
+    "wolf_f1": 0.6708860759493671,
+    "valid_assignment_rate": 1.0,
+    "adversary_precision": 0.7464788732394366,
+    "adversary_recall": 0.6091954022988506,
+    "adversary_f1": 0.6708860759493671
+   },
+   "probabilistic_metrics": {
+    "available": true,
+    "n_games": 44,
+    "nll": 0.25516982654802783,
+    "brier": 0.16177590510110876,
+    "wolf_auroc": 0.8944083694083694,
+    "marginal_accuracy": 0.8484837462557547,
+    "adversary_auroc": 0.8944083694083694
+   },
+   "vs_full": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": 0.0,
+      "ci_95": [
+       0.0,
+       0.0
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": 0.0,
+      "ci_95": [
+       0.0,
+       0.0
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": 0.0,
+      "ci_95": [
+       0.0,
+       0.0
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": 0.0,
+      "ci_95": [
+       0.0,
+       0.0
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   },
+   "vs_dhi_only": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": 0.008316115702479336,
+      "ci_95": [
+       -0.008098025711662078,
+       0.02463269054178144
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.008316115702479336,
+      "p_value": 0.38146185381461856,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": 0.003135904558118179,
+      "ci_95": [
+       -0.021530176909433874,
+       0.02708281677902422
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.003135904558118179,
+      "p_value": 0.8358164183581642,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": 2.523234146875356e-18,
+      "ci_95": [
+       -0.041666666666666664,
+       0.03787878787878789
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 2.523234146875356e-18,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": 0.045454545454545456,
+      "ci_95": [
+       -0.045454545454545456,
+       0.13636363636363635
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.045454545454545456,
+      "p_value": 0.6275372462753724,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   }
+  },
+  "lean_mechanical_only": {
+   "terminal_metrics": {
+    "ria": 0.8836104513064132,
+    "ria_game_mean": 0.8853740325331234,
+    "ria_game_std": 0.12145345720828148,
+    "macro_f1": 0.8100407930237483,
+    "game_exact_match": 0.4318181818181818,
+    "wolf_precision": 0.7638888888888888,
+    "wolf_recall": 0.632183908045977,
+    "wolf_f1": 0.6918238993710691,
+    "valid_assignment_rate": 1.0,
+    "adversary_precision": 0.7638888888888888,
+    "adversary_recall": 0.632183908045977,
+    "adversary_f1": 0.6918238993710691
+   },
+   "probabilistic_metrics": {
+    "available": true,
+    "n_games": 44,
+    "nll": 0.2584671226938789,
+    "brier": 0.16384543996974266,
+    "wolf_auroc": 0.8928165584415584,
+    "marginal_accuracy": 0.8498546525204886,
+    "adversary_auroc": 0.8928165584415584
+   },
+   "vs_full": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": 0.008207070707070708,
+      "ci_95": [
+       -0.004040404040404036,
+       0.02386363636363636
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.008207070707070708,
+      "p_value": 0.37246275372462756,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": 0.013869463869463868,
+      "ci_95": [
+       -0.00873440285204991,
+       0.04128616481557657
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.013869463869463868,
+      "p_value": 0.37246275372462756,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": 0.022727272727272728,
+      "ci_95": [
+       -0.015151515151515154,
+       0.06818181818181818
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.022727272727272728,
+      "p_value": 0.49535046495350465,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": 0.022727272727272728,
+      "ci_95": [
+       -0.045454545454545456,
+       0.09090909090909091
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.022727272727272728,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   },
+   "vs_dhi_only": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": 0.016523186409550042,
+      "ci_95": [
+       0.0005681818181818212,
+       0.03293732782369146
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.016523186409550042,
+      "p_value": 0.06569343065693431,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": 0.017005368427582046,
+      "ci_95": [
+       -0.004353244794421266,
+       0.039970218549939915
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.017005368427582046,
+      "p_value": 0.1573842615738426,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": 0.022727272727272728,
+      "ci_95": [
+       -0.011363636363636364,
+       0.060606060606060615
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.022727272727272728,
+      "p_value": 0.28247175282471754,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": 0.06818181818181818,
+      "ci_95": [
+       -0.022727272727272728,
+       0.1590909090909091
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.06818181818181818,
+      "p_value": 0.37966203379662034,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   }
+  },
+  "full_test_time_without_dhi": {
+   "terminal_metrics": {
+    "ria": 0.850356294536817,
+    "ria_game_mean": 0.8483889216843763,
+    "ria_game_std": 0.12243741794170974,
+    "macro_f1": 0.7316599386894103,
+    "game_exact_match": 0.20454545454545456,
+    "wolf_precision": 0.7222222222222222,
+    "wolf_recall": 0.4482758620689655,
+    "wolf_f1": 0.5531914893617021,
+    "valid_assignment_rate": 1.0,
+    "adversary_precision": 0.7222222222222222,
+    "adversary_recall": 0.4482758620689655,
+    "adversary_f1": 0.5531914893617021
+   },
+   "probabilistic_metrics": {
+    "available": true,
+    "n_games": 44,
+    "nll": 0.28581745765916955,
+    "brier": 0.19015136581741532,
+    "wolf_auroc": 0.8557720057720057,
+    "marginal_accuracy": 0.8081738113075244,
+    "adversary_auroc": 0.8557720057720057
+   },
+   "vs_full": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": -0.02877804014167652,
+      "ci_95": [
+       -0.071900826446281,
+       0.013646202282565913
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.02877804014167652,
+      "p_value": 0.20007999200079993,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": -0.07200756408116384,
+      "ci_95": [
+       -0.14993248495570474,
+       0.005534766465669924
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.07200756408116384,
+      "p_value": 0.08239176082391761,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": -0.12878787878787878,
+      "ci_95": [
+       -0.25757575757575757,
+       -1.0092936587501423e-17
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.12878787878787878,
+      "p_value": 0.07329267073292671,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": -0.20454545454545456,
+      "ci_95": [
+       -0.3409090909090909,
+       -0.09090909090909091
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.20454545454545456,
+      "p_value": 0.0038996100389961006,
+      "significant": true,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   },
+   "vs_dhi_only": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": -0.02046192443919718,
+      "ci_95": [
+       -0.06561065197428836,
+       0.02492784992784992
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.02046192443919718,
+      "p_value": 0.38336166383361664,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": -0.06887165952304566,
+      "ci_95": [
+       -0.14673725934368348,
+       0.00892433941265915
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.06887165952304566,
+      "p_value": 0.09019098090190981,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": -0.12878787878787878,
+      "ci_95": [
+       -0.25757575757575757,
+       -1.0092936587501423e-17
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.12878787878787878,
+      "p_value": 0.0638936106389361,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": -0.1590909090909091,
+      "ci_95": [
+       -0.2727272727272727,
+       -0.06818181818181818
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.1590909090909091,
+      "p_value": 0.016298370162983702,
+      "significant": true,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   }
+  },
+  "full_retrained": {
+   "terminal_metrics": {
+    "ria": 0.8764845605700713,
+    "ria_game_mean": 0.8771669618260528,
+    "ria_game_std": 0.1262967262054606,
+    "macro_f1": 0.7974313420682508,
+    "game_exact_match": 0.4090909090909091,
+    "wolf_precision": 0.7464788732394366,
+    "wolf_recall": 0.6091954022988506,
+    "wolf_f1": 0.6708860759493671,
+    "valid_assignment_rate": 1.0,
+    "adversary_precision": 0.7464788732394366,
+    "adversary_recall": 0.6091954022988506,
+    "adversary_f1": 0.6708860759493671
+   },
+   "probabilistic_metrics": {
+    "available": true,
+    "n_games": 44,
+    "nll": 0.25516982801750454,
+    "brier": 0.16177590699940866,
+    "wolf_auroc": 0.8944083694083694,
+    "marginal_accuracy": 0.8484837462823073,
+    "adversary_auroc": 0.8944083694083694
+   },
+   "vs_full": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": 0.0,
+      "ci_95": [
+       0.0,
+       0.0
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": 0.0,
+      "ci_95": [
+       0.0,
+       0.0
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": 0.0,
+      "ci_95": [
+       0.0,
+       0.0
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": 0.0,
+      "ci_95": [
+       0.0,
+       0.0
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   },
+   "vs_dhi_only": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": 0.008316115702479336,
+      "ci_95": [
+       -0.008098025711662078,
+       0.02463269054178144
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.008316115702479336,
+      "p_value": 0.38146185381461856,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": 0.003135904558118179,
+      "ci_95": [
+       -0.021530176909433874,
+       0.02708281677902422
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.003135904558118179,
+      "p_value": 0.8358164183581642,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": 2.523234146875356e-18,
+      "ci_95": [
+       -0.041666666666666664,
+       0.03787878787878789
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 2.523234146875356e-18,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": 0.045454545454545456,
+      "ci_95": [
+       -0.045454545454545456,
+       0.13636363636363635
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.045454545454545456,
+      "p_value": 0.6275372462753724,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   }
+  },
+  "v1_no_language": {
+   "terminal_metrics": {
+    "ria": 0.8907363420427553,
+    "ria_game_mean": 0.891697002492457,
+    "ria_game_std": 0.1107178006948359,
+    "macro_f1": 0.8172191180912112,
+    "game_exact_match": 0.36363636363636365,
+    "wolf_precision": 0.8059701492537313,
+    "wolf_recall": 0.6206896551724138,
+    "wolf_f1": 0.7012987012987013,
+    "valid_assignment_rate": 1.0,
+    "adversary_precision": 0.8059701492537313,
+    "adversary_recall": 0.6206896551724138,
+    "adversary_f1": 0.7012987012987013
+   },
+   "probabilistic_metrics": {
+    "available": true,
+    "n_games": 44,
+    "nll": 0.25730839392186444,
+    "brier": 0.16308403198577437,
+    "wolf_auroc": 0.9010236291486291,
+    "marginal_accuracy": 0.8355181417522057,
+    "adversary_auroc": 0.9010236291486291
+   },
+   "vs_full": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": 0.014530040666404308,
+      "ci_95": [
+       -0.01712580348943985,
+       0.04756165551620097
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.014530040666404308,
+      "p_value": 0.38946105389461055,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": 0.023505807351325222,
+      "ci_95": [
+       -0.030568167349584462,
+       0.08154051996491483
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.023505807351325222,
+      "p_value": 0.42305769423057693,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": 0.03787878787878787,
+      "ci_95": [
+       -0.05303030303030303,
+       0.13636363636363635
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.03787878787878787,
+      "p_value": 0.4834516548345166,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": -0.045454545454545456,
+      "ci_95": [
+       -0.18181818181818182,
+       0.06818181818181818
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.045454545454545456,
+      "p_value": 0.7297270272972702,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   },
+   "vs_dhi_only": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": 0.022846156368883642,
+      "ci_95": [
+       -0.008910533910533909,
+       0.057252722025449294
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.022846156368883642,
+      "p_value": 0.19558044195580443,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": 0.0266417119094434,
+      "ci_95": [
+       -0.024371395288577954,
+       0.08112821024005235
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0266417119094434,
+      "p_value": 0.3397660233976602,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": 0.03787878787878787,
+      "ci_95": [
+       -0.045454545454545456,
+       0.125
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.03787878787878787,
+      "p_value": 0.45195480451954806,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": 0.0,
+      "ci_95": [
+       -0.13636363636363635,
+       0.13636363636363635
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   }
+  },
+  "v2_ungated": {
+   "terminal_metrics": {
+    "ria": 0.8717339667458432,
+    "ria_game_mean": 0.8698896431850976,
+    "ria_game_std": 0.1218816887709623,
+    "macro_f1": 0.7896402398401066,
+    "game_exact_match": 0.36363636363636365,
+    "wolf_precision": 0.7323943661971831,
+    "wolf_recall": 0.5977011494252874,
+    "wolf_f1": 0.6582278481012659,
+    "valid_assignment_rate": 1.0,
+    "adversary_precision": 0.7323943661971831,
+    "adversary_recall": 0.5977011494252874,
+    "adversary_f1": 0.6582278481012659
+   },
+   "probabilistic_metrics": {
+    "available": true,
+    "n_games": 44,
+    "nll": 0.2627098993317905,
+    "brier": 0.17012791415880663,
+    "wolf_auroc": 0.8879960317460317,
+    "marginal_accuracy": 0.8441608394229724,
+    "adversary_auroc": 0.8879960317460317
+   },
+   "vs_full": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": -0.007277318640955001,
+      "ci_95": [
+       -0.03402203856749311,
+       0.022107438016528928
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.007277318640955001,
+      "p_value": 0.6073392660733926,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": -0.011846991587703666,
+      "ci_95": [
+       -0.06030876265976886,
+       0.04147922725709103
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.011846991587703666,
+      "p_value": 0.6481351864813518,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": -0.01893939393939394,
+      "ci_95": [
+       -0.10227272727272728,
+       0.06818181818181818
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.01893939393939394,
+      "p_value": 0.6975302469753024,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": -0.045454545454545456,
+      "ci_95": [
+       -0.1590909090909091,
+       0.09090909090909091
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.045454545454545456,
+      "p_value": 0.7211278872112789,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   },
+   "vs_dhi_only": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": 0.001038797061524334,
+      "ci_95": [
+       -0.031089302112029385,
+       0.03581267217630853
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.001038797061524334,
+      "p_value": 0.9755024497550245,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": -0.008711087029585486,
+      "ci_95": [
+       -0.061459435172670475,
+       0.04779122773511319
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.008711087029585486,
+      "p_value": 0.7553244675532447,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": -0.018939393939393936,
+      "ci_95": [
+       -0.10606060606060606,
+       0.07196969696969698
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.018939393939393936,
+      "p_value": 0.7379262073792621,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": 0.0,
+      "ci_95": [
+       -0.13636363636363635,
+       0.13636363636363635
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   }
+  },
+  "v3_shared_gate": {
+   "terminal_metrics": {
+    "ria": 0.8693586698337292,
+    "ria_game_mean": 0.8703659976387249,
+    "ria_game_std": 0.1250868646529021,
+    "macro_f1": 0.7907876071812572,
+    "game_exact_match": 0.38636363636363635,
+    "wolf_precision": 0.7105263157894737,
+    "wolf_recall": 0.6206896551724138,
+    "wolf_f1": 0.6625766871165644,
+    "valid_assignment_rate": 1.0,
+    "adversary_precision": 0.7105263157894737,
+    "adversary_recall": 0.6206896551724138,
+    "adversary_f1": 0.6625766871165644
+   },
+   "probabilistic_metrics": {
+    "available": true,
+    "n_games": 44,
+    "nll": 0.26250910247405335,
+    "brier": 0.17032058617502177,
+    "wolf_auroc": 0.8942054473304474,
+    "marginal_accuracy": 0.8436636681028061,
+    "adversary_auroc": 0.8942054473304474
+   },
+   "vs_full": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": -0.006800964187327818,
+      "ci_95": [
+       -0.029522497704315878,
+       0.01546717171717173
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.006800964187327818,
+      "p_value": 0.5955404459554045,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": -0.0008066774127145639,
+      "ci_95": [
+       -0.03939871403106698,
+       0.03817608367724467
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.0008066774127145639,
+      "p_value": 0.9729027097290271,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": 0.0037878787878787897,
+      "ci_95": [
+       -0.0606060606060606,
+       0.06818181818181818
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0037878787878787897,
+      "p_value": 0.9476052394760524,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": -0.022727272727272728,
+      "ci_95": [
+       -0.11363636363636363,
+       0.06818181818181818
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": -0.022727272727272728,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   },
+   "vs_dhi_only": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": 0.0015151515151515173,
+      "ci_95": [
+       -0.02323232323232323,
+       0.026515151515151512
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0015151515151515173,
+      "p_value": 0.9845015498450155,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": 0.0023292271454036155,
+      "ci_95": [
+       -0.037005825057295647,
+       0.04163881461675579
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.0023292271454036155,
+      "p_value": 0.9394060593940606,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": 0.003787878787878792,
+      "ci_95": [
+       -0.0606060606060606,
+       0.06818181818181818
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.003787878787878792,
+      "p_value": 0.8475152484751525,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": 0.022727272727272728,
+      "ci_95": [
+       -0.09090909090909091,
+       0.13636363636363635
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.022727272727272728,
+      "p_value": 1.0,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   }
+  },
+  "v4_early_fusion_30ep": {
+   "terminal_metrics": {
+    "ria": 0.8931116389548693,
+    "ria_game_mean": 0.8941607634789452,
+    "ria_game_std": 0.11742218254543295,
+    "macro_f1": 0.8288262240573923,
+    "game_exact_match": 0.45454545454545453,
+    "wolf_precision": 0.7763157894736842,
+    "wolf_recall": 0.6781609195402298,
+    "wolf_f1": 0.7239263803680982,
+    "valid_assignment_rate": 1.0,
+    "adversary_precision": 0.7763157894736842,
+    "adversary_recall": 0.6781609195402298,
+    "adversary_f1": 0.7239263803680982
+   },
+   "probabilistic_metrics": {
+    "available": true,
+    "n_games": 44,
+    "nll": 0.23516231041671684,
+    "brier": 0.15044968997307107,
+    "wolf_auroc": 0.9160218253968254,
+    "marginal_accuracy": 0.8600649341267002,
+    "adversary_auroc": 0.9160218253968254
+   },
+   "vs_full": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": 0.016993801652892573,
+      "ci_95": [
+       -0.015587695133149664,
+       0.05283516988062443
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.016993801652892573,
+      "p_value": 0.34266573342665735,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": 0.036964946388321,
+      "ci_95": [
+       -0.017042215610327066,
+       0.09815938920041088
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.036964946388321,
+      "p_value": 0.22257774222577742,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": 0.06439393939393939,
+      "ci_95": [
+       -0.02272727272727273,
+       0.16666666666666666
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.06439393939393939,
+      "p_value": 0.2253774622537746,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": 0.045454545454545456,
+      "ci_95": [
+       -0.09090909090909091,
+       0.18181818181818182
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.045454545454545456,
+      "p_value": 0.7529247075292471,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   },
+   "vs_dhi_only": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": 0.025309917355371903,
+      "ci_95": [
+       -0.007070707070707063,
+       0.06135215794306704
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.025309917355371903,
+      "p_value": 0.1708829117088291,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": 0.04010085094643918,
+      "ci_95": [
+       -0.009862012987012987,
+       0.0960858585858586
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.04010085094643918,
+      "p_value": 0.1591840815918408,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": 0.06439393939393939,
+      "ci_95": [
+       -0.01515151515151515,
+       0.1553030303030303
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.06439393939393939,
+      "p_value": 0.1797820217978202,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": 0.09090909090909091,
+      "ci_95": [
+       -0.045454545454545456,
+       0.22727272727272727
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.09090909090909091,
+      "p_value": 0.3464653534646535,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   }
+  },
+  "v4_early_fusion_21ep": {
+   "terminal_metrics": {
+    "ria": 0.8907363420427553,
+    "ria_game_mean": 0.8917330775285321,
+    "ria_game_std": 0.12154279667848328,
+    "macro_f1": 0.8225256598240469,
+    "game_exact_match": 0.45454545454545453,
+    "wolf_precision": 0.7808219178082192,
+    "wolf_recall": 0.6551724137931034,
+    "wolf_f1": 0.7125,
+    "valid_assignment_rate": 1.0,
+    "adversary_precision": 0.7808219178082192,
+    "adversary_recall": 0.6551724137931034,
+    "adversary_f1": 0.7125
+   },
+   "probabilistic_metrics": {
+    "available": true,
+    "n_games": 44,
+    "nll": 0.25367662630381993,
+    "brier": 0.15848368061547755,
+    "wolf_auroc": 0.9045634920634921,
+    "marginal_accuracy": 0.8541957112191053,
+    "adversary_auroc": 0.9045634920634921
+   },
+   "vs_full": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": 0.014566115702479343,
+      "ci_95": [
+       -0.0029384756657483842,
+       0.03489439853076218
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.014566115702479343,
+      "p_value": 0.16058394160583941,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": 0.02699541600470393,
+      "ci_95": [
+       -0.0027998500037973704,
+       0.06069586051203697
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.02699541600470393,
+      "p_value": 0.11118888111188881,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": 0.045454545454545456,
+      "ci_95": [
+       -0.0037878787878787897,
+       0.10227272727272728
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.045454545454545456,
+      "p_value": 0.14808519148085192,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": 0.045454545454545456,
+      "ci_95": [
+       -0.06818181818181818,
+       0.1590909090909091
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.045454545454545456,
+      "p_value": 0.6885311468853115,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   },
+   "vs_dhi_only": {
+    "ria": {
+     "bootstrap": {
+      "mean_difference": 0.022882231404958677,
+      "ci_95": [
+       0.004292929292929295,
+       0.04256198347107438
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.022882231404958677,
+      "p_value": 0.029497050294970503,
+      "significant": true,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "macro_f1": {
+     "bootstrap": {
+      "mean_difference": 0.030131320562822108,
+      "ci_95": [
+       0.002839746038275445,
+       0.05984082029941163
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.030131320562822108,
+      "p_value": 0.0458954104589541,
+      "significant": true,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "wolf_f1": {
+     "bootstrap": {
+      "mean_difference": 0.045454545454545456,
+      "ci_95": [
+       5.046468293750712e-18,
+       0.09469696969696971
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.045454545454545456,
+      "p_value": 0.0861913808619138,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    },
+    "game_exact_match": {
+     "bootstrap": {
+      "mean_difference": 0.09090909090909091,
+      "ci_95": [
+       0.0,
+       0.20454545454545456
+      ],
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     },
+     "permutation": {
+      "mean_difference": 0.09090909090909091,
+      "p_value": 0.21607839216078392,
+      "significant": false,
+      "n_pairs": 44,
+      "n_resamples": 10000,
+      "seed": 42
+     }
+    }
+   }
+  }
+ }
+}

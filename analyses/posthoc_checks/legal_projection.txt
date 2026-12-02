@@ -1,0 +1,25 @@
+dhi_only row keys ['game_id', 'prediction', 'terminal_metrics', 'probabilistic_metrics']
+200 {}
+400 {}
+600 {}
+800 {}
+1000 {}
+failures {}
+api_calls 0 cache_hits 5504
+
+SC: n=1100 as-scored NLL 0.934 Brier 0.466
+  legal T=1: NLL 0.852 Brier 0.446
+  legal best NLL T=1: NLL 0.852 Brier 0.446
+  legal best Brier T=1: NLL 0.852 Brier 0.446
+  seat-only best NLL T=0.75: NLL 0.887 Brier 0.450
+
+BIRD: n=1100 as-scored NLL 1.403 Brier 0.714
+  legal T=1: NLL 1.382 Brier 0.708
+  legal best NLL T=0.75: NLL 1.377 Brier 0.707
+  legal best Brier T=0.75: NLL 1.377 Brier 0.707
+  seat-only best NLL T=1: NLL 1.403 Brier 0.714
+language_only no rows
+
+CABAL full: NLL 0.649 Brier 0.377
+
+CABAL without_osm: NLL 0.679 Brier 0.388
